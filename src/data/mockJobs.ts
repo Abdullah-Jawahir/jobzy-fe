@@ -1,0 +1,108 @@
+import { Job } from "@/components/jobs/JobCard";
+
+export const mockJobs: Job[] = [
+  {
+    id: "1",
+    title: "Senior Frontend Engineer",
+    company: "Stripe",
+    location: "San Francisco, CA",
+    type: "Full-time",
+    salary: "$180k - $250k",
+    postedAt: "2h ago",
+    skills: ["React", "TypeScript", "Node.js", "GraphQL", "AWS"],
+    fitScore: 94,
+    description:
+      "Join our team to build the future of financial infrastructure. You'll work on high-impact projects that power millions of businesses worldwide.",
+  },
+  {
+    id: "2",
+    title: "Product Designer",
+    company: "Figma",
+    location: "Remote",
+    type: "Full-time",
+    salary: "$140k - $200k",
+    postedAt: "4h ago",
+    skills: ["Figma", "Design Systems", "Prototyping", "User Research"],
+    fitScore: 87,
+    description:
+      "Design intuitive experiences for the world's leading design tool. Collaborate with engineers and PMs to ship products used by millions of designers.",
+  },
+  {
+    id: "3",
+    title: "Backend Engineer",
+    company: "Linear",
+    location: "Remote (EU)",
+    type: "Full-time",
+    salary: "$150k - $220k",
+    postedAt: "6h ago",
+    skills: ["Go", "PostgreSQL", "Redis", "Kubernetes"],
+    fitScore: 78,
+    description:
+      "Build the fastest issue tracking tool for modern software teams. We value simplicity, speed, and beautiful software.",
+  },
+  {
+    id: "4",
+    title: "Full Stack Developer",
+    company: "Vercel",
+    location: "New York, NY",
+    type: "Full-time",
+    salary: "$160k - $230k",
+    postedAt: "8h ago",
+    skills: ["Next.js", "React", "TypeScript", "Vercel", "Edge Functions"],
+    fitScore: 91,
+    description:
+      "Help developers build faster websites. Work on cutting-edge web infrastructure and developer tools.",
+  },
+  {
+    id: "5",
+    title: "Machine Learning Engineer",
+    company: "Anthropic",
+    location: "San Francisco, CA",
+    type: "Full-time",
+    salary: "$200k - $350k",
+    postedAt: "1d ago",
+    skills: ["Python", "PyTorch", "Transformers", "RLHF"],
+    fitScore: 72,
+    description:
+      "Work on AI safety research and building reliable, interpretable, and steerable AI systems.",
+  },
+  {
+    id: "6",
+    title: "DevOps Engineer",
+    company: "Datadog",
+    location: "Boston, MA",
+    type: "Full-time",
+    salary: "$140k - $190k",
+    postedAt: "1d ago",
+    skills: ["Docker", "Kubernetes", "Terraform", "AWS", "Go"],
+    fitScore: 85,
+    description:
+      "Build and maintain infrastructure for the cloud monitoring platform. Scale systems handling petabytes of data.",
+  },
+  {
+    id: "7",
+    title: "iOS Engineer",
+    company: "Notion",
+    location: "San Francisco, CA",
+    type: "Full-time",
+    salary: "$170k - $240k",
+    postedAt: "2d ago",
+    skills: ["Swift", "SwiftUI", "iOS", "Core Data"],
+    fitScore: 68,
+    description:
+      "Build the Notion iOS app used by millions. Create delightful mobile experiences for productivity.",
+  },
+  {
+    id: "8",
+    title: "Engineering Manager",
+    company: "Slack",
+    location: "Remote",
+    type: "Full-time",
+    salary: "$200k - $280k",
+    postedAt: "2d ago",
+    skills: ["Leadership", "Agile", "Technical Strategy", "Team Building"],
+    fitScore: 82,
+    description:
+      "Lead a team of talented engineers building the future of work. Foster an inclusive, high-performing culture.",
+  },
+];
